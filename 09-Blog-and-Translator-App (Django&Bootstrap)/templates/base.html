@@ -1,0 +1,36 @@
+{% load django_bootstrap5 %}
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Blog Posts</title>
+    {# Carga automáticamente el CSS de Bootstrap 5 #}
+    {% bootstrap_css %}
+</head>
+<body>
+    <nav class="navbar navbar-expand-lg navbar bg-primary border-body shadow" data-bs-theme="dark" id="mainNav">
+        <div class="collapse navbar-collapse" id="navbarResponsive">
+            <div class="container-md">
+                <ul class="navbar-nav ml-auto">
+                    <li class="nav-item">
+                        <a class="navbar-brand" href="{% url 'home' %}">Home</a>
+                    </li>
+                    <li>
+                        <a class="navbar-brand" href="{% url 'about_view' %}">About as</a>
+                    </li>
+                    <li>
+                        <a class="navbar-brand" href="{% url 'translator_view' %}">Translator</a>
+                    </li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+    {% block content %}
+    {% endblock content %}
+
+    {# Carga automáticamente el JS de Bootstrap 5 #}
+    {% bootstrap_javascript %}
+
+</body>
+</html>

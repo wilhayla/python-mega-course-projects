@@ -1,0 +1,36 @@
+{
+    "william": {
+        "username": "william",
+        "password": "12345"
+    },
+    "walter": {
+        "username": "walter",
+        "password": "456",
+        "created": "2026-02-09 16-06-24"
+    },
+    "Alexis": {
+        "username": "Alexis",
+        "password": "4546654",
+        "created": "2026-02-09 16-21-42"
+    },
+    "Tania": {
+        "username": "Tania",
+        "password": "444646",
+        "created": "2026-02-09 16-32-30"
+    },
+    "Guille": {
+        "username": "Guille",
+        "password": "4346344",
+        "created": "2026-02-09 16-39-25"
+    },
+    "Joaco": {
+        "username": "Joaco",
+        "password": "22222",
+        "created": "2026-02-09 16-39-46"
+    },
+    "mama": {
+        "username": "mama",
+        "password": "44444",
+        "created": "2026-02-09 16-55-45"
+    }
+}
